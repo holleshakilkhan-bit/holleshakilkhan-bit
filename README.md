@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Holle Shakil Khan 👋
 
-<!--
-**holleshakilkhan-bit/holleshakilkhan-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Developer | SaaS Builder | Python Learner
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm learning and building projects using:
+
+- Artificial Intelligence (AI)
+- Python Programming
+- Claude AI
+- Web Development
+- AI Micro SaaS
+
+### My Goals
+- Build useful AI applications
+- Develop professional coding skills
+- Create innovative SaaS products
+
+### Connect With Me
+GitHub: https://github.com/holleshakilkhan-bit
+
+---
+⭐ Thanks for visiting my profile!
