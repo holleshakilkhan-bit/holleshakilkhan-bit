@@ -84,8 +84,4 @@ khan = {
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=holleshakilkhan-bit&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=holleshakilkhan-bit&theme=tokyonight&no-frame=true&no-bg=true&column=4" alt="GitHub trophies" />
-</p>
-
 <p align="center">⭐ Thanks for visiting my profile!</p>
