@@ -1,31 +1,68 @@
-<h1 align="center">Hi, I'm Shakil Khan 👋</h1>
-<h3 align="center">AI Developer | SaaS Builder | Python Learner</h3>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=520&lines=Building+AI+applications;Exploring+AI+%26+Automation;Learning+Python+every+day;Creating+innovative+SaaS+products" alt="Typing animation" />
+  <img src="./banner.png" alt="Shakil Khan — AI Developer | SaaS Builder" width="100%" />
 </p>
 
-🚀 About Me
-🤖 Building useful AI applications and exploring AI & Automation
-🐍 Learning and building with Python
-🌐 Interested in Web Development and AI Micro SaaS
-🎯 Goal: develop professional coding skills and create innovative SaaS products
-🇧🇩 Based in Bangladesh
-🛠️ Tech Stack
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white" alt="AI" />
-  <img src="https://img.shields.io/badge/Web%20Development-2F81F7?style=for-the-badge&logo=html5&logoColor=white" alt="Web Development" />
-  <img src="https://img.shields.io/badge/SaaS-0EA5E9?style=for-the-badge&logo=cloudflare&logoColor=white" alt="SaaS" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=560&lines=Building+AI+applications;Exploring+AI+%26+Automation;Learning+Python+every+day;Creating+innovative+SaaS+products" alt="Typing animation" />
 </p>
-📌 Featured Projects
+
+## 🎯 About Me
+
+```python
+khan = {
+    "role": "AI Developer | SaaS Builder",
+    "location": "Jessore, Bangladesh 🇧🇩",
+    "building": [
+        "AI & Automation Systems",
+        "Web • E-commerce • CRM",
+        "Gazi Premium Fashion",
+    ],
+    "learning": [
+        "Python",
+        "AI Micro SaaS",
+        "System Design",
+    ],
+    "tech": {
+        "languages": ["Python", "JavaScript", "HTML", "CSS"],
+        "tools": ["Git", "GitHub", "VS Code"],
+        "focus": ["AI", "Automation", "SaaS"],
+    },
+}
+```
+
+> *"The best way to predict the future is to build it."*
+
+## 🤝 Connect With Me
+
+<p>
+  <a href="https://github.com/holleshakilkhan-bit"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.instagram.com/khanrafsan015"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://twitter.com/helloshakilkhan"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+</p>
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,html,css,git,github,vscode,linux" alt="Tech stack" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white" alt="AI" />
+  <img src="https://img.shields.io/badge/Automation-FF6C37?style=for-the-badge&logo=zapier&logoColor=white" alt="Automation" />
+</p>
+
+## 🚀 Featured Projects
 
 - 🤖 [ai-chatbot-cli](https://github.com/holleshakilkhan-bit/ai-chatbot-cli) — Python terminal AI chatbot
 - 💰 [expense-tracker](https://github.com/holleshakilkhan-bit/expense-tracker) — Python expense tracker
 - 🌐 [khan-website](https://github.com/holleshakilkhan-bit/khan-website) — Personal website
 - ⭐ [shakil-portfolio](https://github.com/holleshakilkhan-bit/shakil-portfolio) — My portfolio
 
-🔄 Latest Projects (Auto-Updated)
+## 🔄 Latest Projects (Auto-Updated)
 
 <!-- LATEST-PROJECTS:START -->
 - 🚀 [shakil-portfolio](https://github.com/holleshakilkhan-bit/shakil-portfolio) — My website
@@ -36,17 +73,19 @@
 <sub>Last updated automatically: 16 December 2026</sub>
 <!-- LATEST-PROJECTS:END -->
 
-📊 GitHub Stats
+## 📊 GitHub Analytics
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=holleshakilkhan-bit&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=holleshakilkhan-bit&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
+
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=holleshakilkhan-bit&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
-🤝 Connect With Me
-<p>
-  <a href="https://github.com/holleshakilkhan-bit"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://twitter.com/helloshakilkhan"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=holleshakilkhan-bit&theme=tokyonight&no-frame=true&no-bg=true&column=4" alt="GitHub trophies" />
 </p>
 
 <p align="center">⭐ Thanks for visiting my profile!</p>
