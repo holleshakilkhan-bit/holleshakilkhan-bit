@@ -25,6 +25,17 @@
 - 🌐 [khan-website](https://github.com/holleshakilkhan-bit/khan-website) — Personal website
 - ⭐ [shakil-portfolio](https://github.com/holleshakilkhan-bit/shakil-portfolio) — My portfolio
 
+🔄 Latest Projects (Auto-Updated)
+
+<!-- LATEST-PROJECTS:START -->
+- 🚀 [shakil-portfolio](https://github.com/holleshakilkhan-bit/shakil-portfolio) — My website
+- 🚀 [khan-website](https://github.com/holleshakilkhan-bit/khan-website) — Personal website by Shakil Khan (HTML)
+- 🚀 [expense-tracker](https://github.com/holleshakilkhan-bit/expense-tracker) — Python expense tracker by Shakil Khan (Python)
+- 🚀 [ai-chatbot-cli](https://github.com/holleshakilkhan-bit/ai-chatbot-cli) — Python terminal AI chatbot by Shakil Khan (Python)
+
+<sub>Last updated automatically: 16 December 2026</sub>
+<!-- LATEST-PROJECTS:END -->
+
 📊 GitHub Stats
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=holleshakilkhan-bit&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
