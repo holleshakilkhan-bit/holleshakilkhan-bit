@@ -15,7 +15,7 @@
 
 ## About Me
 
-Hi, I'm **Shakil Khan**, an AI developer and SaaS builder based in **Jessore, Bangladesh**. I build practical AI applications, automation systems, and web products for businesses and everyday users — with a focus on tools that solve real problems in Bangladesh and beyond.
+Hi, I'm **Shakil Khan (ShakilKhan11265)**, an AI developer and SaaS builder based in **Jessore, Bangladesh**. I build practical AI applications, automation systems, and web products for businesses and everyday users — with a focus on tools that solve real problems in Bangladesh and beyond.
 
 - Currently building: **SmartLekha AI**, **Khan SaaS Suite**, and AI agent dashboards
 - Focus areas: AI applications, business automation, SaaS products, e-commerce, and CRM tools
