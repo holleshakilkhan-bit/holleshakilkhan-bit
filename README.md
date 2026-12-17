@@ -67,7 +67,7 @@ Hi, I'm **Shakil Khan**, an AI developer and SaaS builder based in **Jessore, Ba
   <a href="https://www.youtube.com/@AIwithShakilKhan"><img src="https://img.shields.io/badge/YouTube-%40AIwithShakilKhan-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://www.youtube.com/@ShakilKhanOfficialYT"><img src="https://img.shields.io/badge/YouTube-%40ShakilKhanOfficialYT-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Official" /></a>
   <a href="https://github.com/holleshakilkhan-bit"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.instagram.com/khanrafsan015"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.instagram.com/shakilkhanrs12"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://twitter.com/helloshakilkhan"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
