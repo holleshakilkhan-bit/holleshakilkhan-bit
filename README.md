@@ -66,11 +66,12 @@ khan = {
 
 <!-- LATEST-PROJECTS:START -->
 - 🚀 [shakil-portfolio](https://github.com/holleshakilkhan-bit/shakil-portfolio) — My website
-- 🚀 [khan-website](https://github.com/holleshakilkhan-bit/khan-website) — Personal website by Shakil Khan (HTML)
-- 🚀 [expense-tracker](https://github.com/holleshakilkhan-bit/expense-tracker) — Python expense tracker by Shakil Khan (Python)
-- 🚀 [ai-chatbot-cli](https://github.com/holleshakilkhan-bit/ai-chatbot-cli) — Python terminal AI chatbot by Shakil Khan (Python)
+- 🚀 [gazi-whatsapp-ai-bot](https://github.com/holleshakilkhan-bit/gazi-whatsapp-ai-bot) — WhatsApp AI bot for Gazi Premium Fashion (JavaScript)
+- 🚀 [ai-prompt-engineering](https://github.com/holleshakilkhan-bit/ai-prompt-engineering) — AI & Prompt Engineering learning journey by Shakil Khan — prompts, roadmap and real AI projects
+- 🚀 [smartlekha-ai](https://github.com/holleshakilkhan-bit/smartlekha-ai) — SmartLekha AI — full-stack AI SaaS for Bangladeshi users (Next.js, Supabase, Gemini) by Shakil Khan (TypeScript)
+- 🚀 [free-tools-bd](https://github.com/holleshakilkhan-bit/free-tools-bd) — টুকিটাকি — সাতটি ফ্রি বাংলা অনলাইন টুল by Shakil Khan (HTML)
 
-<sub>Last updated automatically: 16 December 2026</sub>
+<sub>Last updated automatically: 17 December 2026</sub>
 <!-- LATEST-PROJECTS:END -->
 
 ## 📊 GitHub Analytics
