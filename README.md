@@ -52,11 +52,13 @@ Hi, I'm **Shakil Khan (ShakilKhan11265)**, an AI developer and SaaS builder base
 ## Latest Projects
 
 <!-- LATEST-PROJECTS:START -->
-- [khan-ai-team](https://github.com/holleshakilkhan-bit/khan-ai-team)
-- [restaurant-demo](https://github.com/holleshakilkhan-bit/restaurant-demo) — Modern responsive restaurant website demo — HTML, CSS, JavaScript, WhatsApp ordering by Shakil Khan
-- [khan-saas-suite](https://github.com/holleshakilkhan-bit/khan-saas-suite)
-- [shakil-portfolio](https://github.com/holleshakilkhan-bit/shakil-portfolio) — Personal portfolio of Shakil Khan — HTML, CSS, JavaScript
-- [smartlekha-ai](https://github.com/holleshakilkhan-bit/smartlekha-ai) — SmartLekha AI — full-stack AI SaaS for Bangladeshi users (Next.js, Supabase, Gemini) by Shakil Khan
+- 🚀 [fake-news-detector](https://github.com/holleshakilkhan-bit/fake-news-detector) — Project (HTML)
+- 🚀 [ai-income-hub](https://github.com/holleshakilkhan-bit/ai-income-hub) — Project (HTML)
+- 🚀 [free-tools-bd](https://github.com/holleshakilkhan-bit/free-tools-bd) — টুকিটাকি — সাতটি ফ্রি বাংলা অনলাইন টুল by Shakil Khan (HTML · ⭐ 1)
+- 🚀 [khan-saas-suite](https://github.com/holleshakilkhan-bit/khan-saas-suite) — Khan SaaS Suite — 20 SaaS business tools in one suite by Shakil Khan (HTML · ⭐ 1)
+- 🚀 [khan-ai-team](https://github.com/holleshakilkhan-bit/khan-ai-team) — Khan AI Team — AI agent team dashboard by Shakil Khan (HTML, GitHub Pages) (HTML · ⭐ 1)
+
+<sub>Last updated automatically: 18 December 2026</sub>
 <!-- LATEST-PROJECTS:END -->
 
 ## Connect With Me
