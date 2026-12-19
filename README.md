@@ -52,13 +52,13 @@ Hi, I'm **Shakil Khan (ShakilKhan11265)**, an AI developer and SaaS builder base
 ## Latest Projects
 
 <!-- LATEST-PROJECTS:START -->
+- 🚀 [llama-cpp-profile](https://github.com/holleshakilkhan-bit/llama-cpp-profile) — Project (HTML)
 - 🚀 [fake-news-detector](https://github.com/holleshakilkhan-bit/fake-news-detector) — Project (HTML)
 - 🚀 [ai-income-hub](https://github.com/holleshakilkhan-bit/ai-income-hub) — Project (HTML)
 - 🚀 [free-tools-bd](https://github.com/holleshakilkhan-bit/free-tools-bd) — টুকিটাকি — সাতটি ফ্রি বাংলা অনলাইন টুল by Shakil Khan (HTML · ⭐ 1)
 - 🚀 [khan-saas-suite](https://github.com/holleshakilkhan-bit/khan-saas-suite) — Khan SaaS Suite — 20 SaaS business tools in one suite by Shakil Khan (HTML · ⭐ 1)
-- 🚀 [khan-ai-team](https://github.com/holleshakilkhan-bit/khan-ai-team) — Khan AI Team — AI agent team dashboard by Shakil Khan (HTML, GitHub Pages) (HTML · ⭐ 1)
 
-<sub>Last updated automatically: 18 December 2026</sub>
+<sub>Last updated automatically: 19 December 2026</sub>
 <!-- LATEST-PROJECTS:END -->
 
 ## Connect With Me
