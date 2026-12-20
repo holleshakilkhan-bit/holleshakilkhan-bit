@@ -52,13 +52,13 @@ Hi, I'm **Shakil Khan (ShakilKhan11265)**, an AI developer and SaaS builder base
 ## Latest Projects
 
 <!-- LATEST-PROJECTS:START -->
+- 🚀 [smartlekha-ai](https://github.com/holleshakilkhan-bit/smartlekha-ai) — SmartLekha AI — full-stack AI SaaS for Bangladeshi users (Next.js, Supabase, Gemini) by Shakil Khan (TypeScript · ⭐ 1)
+- 🚀 [school-automation-system](https://github.com/holleshakilkhan-bit/school-automation-system) — WhatsApp School Automation for Jashore Zilla School — notices, results, attendance and fee reminders delivered to guardians on WhatsApp.
 - 🚀 [llama-cpp-profile](https://github.com/holleshakilkhan-bit/llama-cpp-profile) — Project (HTML)
 - 🚀 [fake-news-detector](https://github.com/holleshakilkhan-bit/fake-news-detector) — Project (HTML)
 - 🚀 [ai-income-hub](https://github.com/holleshakilkhan-bit/ai-income-hub) — Project (HTML)
-- 🚀 [free-tools-bd](https://github.com/holleshakilkhan-bit/free-tools-bd) — টুকিটাকি — সাতটি ফ্রি বাংলা অনলাইন টুল by Shakil Khan (HTML · ⭐ 1)
-- 🚀 [khan-saas-suite](https://github.com/holleshakilkhan-bit/khan-saas-suite) — Khan SaaS Suite — 20 SaaS business tools in one suite by Shakil Khan (HTML · ⭐ 1)
 
-<sub>Last updated automatically: 19 December 2026</sub>
+<sub>Last updated automatically: 20 December 2026</sub>
 <!-- LATEST-PROJECTS:END -->
 
 ## Connect With Me
