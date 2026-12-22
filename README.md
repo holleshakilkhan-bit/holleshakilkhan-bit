@@ -52,13 +52,13 @@ Hi, I'm **Shakil Khan (ShakilKhan11265)**, an AI developer and SaaS builder base
 ## Latest Projects
 
 <!-- LATEST-PROJECTS:START -->
-- 🚀 [shakil-portfolio](https://github.com/holleshakilkhan-bit/shakil-portfolio) — My website (JavaScript · ⭐ 1)
-- 🚀 [khan-saas-suite](https://github.com/holleshakilkhan-bit/khan-saas-suite) — Khan SaaS Suite — 20 SaaS business tools in one suite by Shakil Khan (HTML · ⭐ 1)
-- 🚀 [smartlekha-ai](https://github.com/holleshakilkhan-bit/smartlekha-ai) — SmartLekha AI — full-stack AI SaaS for Bangladeshi users (Next.js, Supabase, Gemini) by Shakil Khan (TypeScript · ⭐ 1)
-- 🚀 [khan-ai-team](https://github.com/holleshakilkhan-bit/khan-ai-team) — Khan AI Team — AI agent team dashboard by Shakil Khan (HTML, GitHub Pages) (HTML · ⭐ 1)
+- 🚀 [github-8-projects](https://github.com/holleshakilkhan-bit/github-8-projects) — Hub for 8 GitHub projects with live demos (HTML)
+- 🚀 [task-management-api](https://github.com/holleshakilkhan-bit/task-management-api) — Task Management API preview demo (HTML)
 - 🚀 [shakil-khan-developer-hub](https://github.com/holleshakilkhan-bit/shakil-khan-developer-hub) — Shakil Khan Developer Hub (HTML)
+- 🚀 [free-tools-bd](https://github.com/holleshakilkhan-bit/free-tools-bd) — টুকিটাকি — সাতটি ফ্রি বাংলা অনলাইন টুল by Shakil Khan (HTML · ⭐ 1)
+- 🚀 [restaurant-demo](https://github.com/holleshakilkhan-bit/restaurant-demo) — Modern responsive restaurant website demo — HTML, CSS, JavaScript, WhatsApp ordering by Shakil Khan (HTML · ⭐ 1)
 
-<sub>Last updated automatically: 21 December 2026</sub>
+<sub>Last updated automatically: 22 December 2026</sub>
 <!-- LATEST-PROJECTS:END -->
 
 ## Connect With Me
