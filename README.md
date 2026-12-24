@@ -52,13 +52,13 @@ Hi, I'm **Shakil Khan (ShakilKhan11265)**, an AI developer and SaaS builder base
 ## Latest Projects
 
 <!-- LATEST-PROJECTS:START -->
+- 🚀 [khan-43-skills](https://github.com/holleshakilkhan-bit/khan-43-skills) — Project (HTML)
+- 🚀 [khan-all-tools](https://github.com/holleshakilkhan-bit/khan-all-tools) — Khan all-tools website (HTML)
 - 🚀 [khan-workspace](https://github.com/holleshakilkhan-bit/khan-workspace) — Redirect to Shakil Khan Developer Workspace on Netlify (HTML)
 - 🚀 [github-8-projects](https://github.com/holleshakilkhan-bit/github-8-projects) — Hub for 8 GitHub projects with live demos (HTML)
 - 🚀 [task-management-api](https://github.com/holleshakilkhan-bit/task-management-api) — Task Management API preview demo (JavaScript)
-- 🚀 [shakil-khan-developer-hub](https://github.com/holleshakilkhan-bit/shakil-khan-developer-hub) — Shakil Khan Developer Hub (HTML)
-- 🚀 [free-tools-bd](https://github.com/holleshakilkhan-bit/free-tools-bd) — টুকিটাকি — সাতটি ফ্রি বাংলা অনলাইন টুল by Shakil Khan (HTML · ⭐ 1)
 
-<sub>Last updated automatically: 23 December 2026</sub>
+<sub>Last updated automatically: 24 December 2026</sub>
 <!-- LATEST-PROJECTS:END -->
 
 ## Connect With Me
