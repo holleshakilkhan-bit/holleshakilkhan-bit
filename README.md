@@ -52,13 +52,13 @@ Hi, I'm **Shakil Khan (ShakilKhan11265)**, an AI developer and SaaS builder base
 ## Latest Projects
 
 <!-- LATEST-PROJECTS:START -->
+- 🚀 [smartlekha-ai](https://github.com/holleshakilkhan-bit/smartlekha-ai) — SmartLekha AI — full-stack AI SaaS for Bangladeshi users (Next.js, Supabase, Gemini) by Shakil Khan (TypeScript · ⭐ 1)
 - 🚀 [khan-43-skills](https://github.com/holleshakilkhan-bit/khan-43-skills) — Project (HTML)
 - 🚀 [khan-all-tools](https://github.com/holleshakilkhan-bit/khan-all-tools) — Khan all-tools website (HTML)
 - 🚀 [khan-workspace](https://github.com/holleshakilkhan-bit/khan-workspace) — Redirect to Shakil Khan Developer Workspace on Netlify (HTML)
 - 🚀 [github-8-projects](https://github.com/holleshakilkhan-bit/github-8-projects) — Hub for 8 GitHub projects with live demos (HTML)
-- 🚀 [task-management-api](https://github.com/holleshakilkhan-bit/task-management-api) — Task Management API preview demo (JavaScript)
 
-<sub>Last updated automatically: 24 December 2026</sub>
+<sub>Last updated automatically: 25 December 2026</sub>
 <!-- LATEST-PROJECTS:END -->
 
 ## Connect With Me
